@@ -630,5 +630,3 @@ So once again, our debug-logging works. :-)
 
 The binary "su" could be deployed much simpler than flashing by pushing
 the binary with adb.
-
-
